@@ -170,12 +170,12 @@
 
 /* Títulos em seções com fundo branco */
 .evento-section.section-background-white .evento-titulo {
-  color: #8b0000; /* Mantém a cor vermelha para contraste */
+  color: #2B3454; /* Mantém a cor Azul para contraste */
 }
 
 /* Estilos para títulos de seção */
 .section-text-only h2 {
-    color: #8B0000;
+    color: #2B3454;
     margin-bottom: 20px;
     font-size: 3rem;
 }
@@ -183,7 +183,7 @@
 /* Estilos para o título alinhado à esquerda */
 .section-title-left {
     text-align: left;
-    color: #8B0000;
+    color: #2B3454;
     margin-bottom: 20px;
     font-size: 2rem;
 }
@@ -419,7 +419,7 @@
   font-size: 1.75rem;
   font-weight: bold;
   margin-bottom: 0.5rem;
-  color: #8b0000;
+  color: #2B3454;
 }
 
 .evento-info {
